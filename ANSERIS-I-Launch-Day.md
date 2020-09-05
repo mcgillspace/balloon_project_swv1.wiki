@@ -14,14 +14,15 @@ Bring to launch
 
 How to set-up box prior to launch
 
-1. Place Raspberry Pi camera into hole.
-2. Connect battery to Raspberry Pi.
-3. Boot Raspberry Pi first (ssh into Pi).
-4. Put camera in hole.
-5. Put main board (with antenna attached) and make sure the batteries are facing down. The USB must be detached.
-6. Attach USB to camera. 
-7. Screw in the camera to the main board.
-8. Plug in payload connection from main board to mini power board.
+1. Place Raspberry Pi camera into hole at the bottom of the box. Screw the camera board into the styrofoam.
+2. Connect charger to Raspberry Pi by USB. Tape it down.
+3. Boot Raspberry Pi first (ssh into Pi). Tape it down to styrofoam.
+4. Put camera in hole at the side of the box. Pointy side to flat side of case for both batteries.
+5. Put (green/orange) batteries in the main board. Make sure they are connected properly.
+6. Put main board (with antenna attached) and make sure the batteries are facing down. The USB must be detached.
+7. Attach USB to camera. 
+8. Screw in the camera to the main board.
+9. Plug in payload connection from main board to mini power board. Order of wires: green, yellow, orange.
 
 
 
