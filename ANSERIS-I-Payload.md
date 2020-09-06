@@ -18,3 +18,5 @@ There are 3 Payload pins on the main board.
 * Bottom pin - SDA to PB9 on test board
 
 ## Software
+
+The Raspberry Pi will not be connected to the IDS camera at initial boot. This means that the drivers cannot be initialized at reboot, and so we will lose the first photo so that the drivers can be initialized.
