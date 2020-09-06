@@ -3,16 +3,16 @@ Welcome to the ANSERIS-I Payload wiki!
 ## Payload Connections
 1. Setup the hardware connections on the main board.
 There are 3 Payload pins on the main board. 
-* Left pin - SDA, orange wire
-* Right pin - SCL, yellow wire
-* Bottom pin - ground, green wire
+* Left pin - SDA
+* Right pin - SCL
+* Bottom pin - ground
 
-2. Setup the mini power board connections for the SMT32 header.
-* Top pin - ground, green wire
-* Middle pin - SDA, orange wire
-* Bottom pin - SCL, yellow wire
+2. Setup the mini power board connections for the Raspberry Pi.
+* Top pin - ground
+* Middle pin - SCL
+* Bottom pin - SDA
 
-3. Setup the mini power board connections for the Raspberry Pi.
-* Top pin - ground,
-* Middle pin - SDA, 
-* Bottom pin - SCL, 
+3. Setup the mini power board connections for the STM32 header.
+* Top pin - ground to ground on pi
+* Middle pin - SCL to PB6 on test board
+* Bottom pin - SDA to PB9 on test board
