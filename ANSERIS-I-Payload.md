@@ -9,7 +9,7 @@ There are 3 Payload pins on the main board.
 
 2. Setup the mini power board connections for the Raspberry Pi.
 * Top pin - ground
-* Middle pin - SCL
+* Middle pin - SCL, furthest one on pi
 * Bottom pin - SDA
 
 3. Setup the mini power board connections for the STM32 header.
