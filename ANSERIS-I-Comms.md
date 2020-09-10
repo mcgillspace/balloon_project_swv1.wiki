@@ -14,9 +14,15 @@ Encryption keys for code
 * command: flash_bootloader --keys \
 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF \
 FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF --hwid 0001 openlst_437_bootloader.hex
-Connect to UART by using the radio_terminal command. The terminal will display the following:
+Connect to UART by using the radio_terminal command. Then run the following command on a different terminal (after ssh into VM):
+sudo screen /dev/ttyUSB0 115200 
 
+
+Now in the original terminal, write: 
 radio_terminal
+
+
+The secondary terminal will display the following:
 < lst ascii "OpenLST BL 1874e4b"
 < lst ascii "OpenLST BL 1874e4b"
 < lst ascii "OpenLST BL 1874e4b"
